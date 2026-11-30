@@ -4,7 +4,7 @@ import modelo.Pedido;
 import java.io.Serializable;
 
 public class Mensaje implements Serializable{
-    public enum tipoMensaje {NUEVO_PEDIDO,PEDIDO_LISTO,PEDIR_CUENTA, CUENTA, PAGAR,ERROR, CIERRE_CAJA, INFO};
+    public enum tipoMensaje {NUEVO_PEDIDO,PEDIDO_LISTO,PEDIR_CUENTA, PAGAR, CIERRE_CAJA, INFO};
     private tipoMensaje tipo;
     private Pedido pedido;
     private int numMesa;

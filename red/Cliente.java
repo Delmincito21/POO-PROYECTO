@@ -79,19 +79,4 @@ public void cerrarConexion(){
 
     }
 }
-public static void main(String[] args) {   
-        final  String HOST ="127.0.0.1";
-        final int puerto = 8080;
-        Cliente cliente = new Cliente(HOST, puerto);
-        cliente.conectar();
-        if(cliente.isConectado){
-            System.out.println("Cliente listo");
-
-            Mensaje msg = new Mensaje(Mensaje.tipoMensaje.INFO, null, 0, "SOY el cliente");
-            cliente.enviarMsgServidor(msg);
-            cliente.cerrarConexion();
-        }
-    
-        
-    }
 }

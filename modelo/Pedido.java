@@ -2,7 +2,7 @@ package modelo;
 import java.io.Serializable;
 
 public abstract class Pedido implements Serializable{
-    public enum EstadoPedido {PENDIENTE, PROCESO, LISTO, ENTREGADO}
+    public enum EstadoPedido {PENDIENTE, PROCESO, LISTO}
     private String idPedido;
     private int numMesa;
     private String descripcion;

@@ -42,30 +42,8 @@ public Mesa obtenerMesa(int numMesa){
         System.out.println("Pedido agregado a la mesa "+ numMesa + " Descripción: " + pedido.getDescripcion());
     }
 
-    
-    public List<Pedido> getPedidosActivos(){
-        List<Pedido> pedidosActivos = new ArrayList<>();
-
-       for(Mesa mesa : mesas.values()){
-        for(Pedido pedido : mesa.getListaPedidos()){
-            if(pedido.getEstadoPedido() != EstadoPedido.ENTREGADO){
-                pedidosActivos.add(pedido);
-            }
-        }
-       }
-       return pedidosActivos;
-    }
-
-        public List<Pedido> getHistorialPedidos() {
+    public List<Pedido> getHistorialPedidos() {
         return historialPedidos;
     }
-    public Pedido buscarPedido(String idPedido)
-    {
-        for(Pedido p : historialPedidos){
-            if(p.getIdPedido().equals(idPedido)){
-                return p;
-            } 
-        }
-        throw new IllegalArgumentException("Pedido de ID: " + idPedido + " no existe.");
-    }
+    
 }
