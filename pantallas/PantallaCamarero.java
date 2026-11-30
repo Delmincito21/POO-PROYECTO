@@ -47,9 +47,6 @@ public class PantallaCamarero extends PantallaBase {
         txtDescripcion = new JTextField();
         txtPrecio = new JTextField();
         txtCantidad = new JTextField();
-        
-        checkTieneBebida = new JCheckBox("Incluye bebida");
-        checkTieneAlcohol = new JCheckBox("Tiene alcohol");
 
         lblOpciones = new JLabel("Opciones:");
         checkTieneBebida = new JCheckBox("Incluye bebida");
@@ -111,9 +108,7 @@ public class PantallaCamarero extends PantallaBase {
             int cantidad = Integer.parseInt(txtCantidad.getText());
 
             if (descripcion.isEmpty() || precio <= 0 || cantidad <= 0) {
-
-                JOptionPane.showMessageDialog(this,
-                    "Introduce datos válidos.");
+                JOptionPane.showMessageDialog(this,"Introduce datos válidos.");
                 return;
             }
             int mesa = (int) comboMesa.getSelectedItem();
