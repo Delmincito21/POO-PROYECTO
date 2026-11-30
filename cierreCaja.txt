@@ -1,7 +1,8 @@
 ====CIERRE DE CAJA====
-Fecha:  2026-11-30T14:19:27.503528
+Fecha:  2026-11-30T18:26:58.606897
 --------------------------------
-Mesa : 1 Total: 192.0
-Mesa : 2 Total: 192.0
+Mesa : 1 Total: 256.0
+Mesa : 1 Total: 256.0
+Mesa : 1 Total: 64.0
 --------------------------------
-Total General: 384.0
+Total General: 576.0
