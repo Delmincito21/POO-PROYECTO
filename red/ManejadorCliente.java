@@ -55,7 +55,17 @@ public class ManejadorCliente implements Runnable{
                     case PEDIR_CUENTA:
                         Mesa mesa = restaurante.obtenerMesa(mensaje.getNumMesa());
                         double total = mesa.TotalCuenta();
-                        enviarMensaje(new Mensaje(Mensaje.tipoMensaje.PEDIR_CUENTA, mensaje.getPedido(), mensaje.getNumMesa(), "Total a pagar: " + total));
+                        String linea = "\n-----------------------\n";
+                        String factura = "=CUENTA=\n" + "Mesa: " + mensaje.getNumMesa()  + linea ;
+
+
+                        for (Pedido p : mesa.getListaPedidos()) {
+                            factura += p.getDescripcion() +  " | " + p.getPrecioBase() + " pesos\n";
+                        }
+
+                        factura += linea + "Total a pagar: " + total + " pesos.";
+
+                        enviarMensaje(new Mensaje(Mensaje.tipoMensaje.PEDIR_CUENTA, mensaje.getPedido(), mensaje.getNumMesa(),factura));
                         break;
                     case PAGAR:
                         Mesa mesaPagar = restaurante.obtenerMesa(mensaje.getNumMesa());
