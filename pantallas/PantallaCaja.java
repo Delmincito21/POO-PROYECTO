@@ -121,9 +121,8 @@ public class PantallaCaja extends PantallaBase {
         switch (m.getTipo()) {
             case PEDIR_CUENTA:
                 if (m.getNumMesa() == mesaSeleccionada) {
-                    areaCuenta.setText("=== CUENTA ===\n\n" + "Mesa: " + m.getNumMesa() + " " +m.getDescripcion());
-                    lblTotal.setText(m.getDescripcion());
-
+                    areaCuenta.setText(m.getDescripcion());
+                   
                     cuentaSolicitada = true;
                     btnPagar.setEnabled(true);
                     lblEstado.setText("Cuenta recibida correctamente.");
